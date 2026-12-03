@@ -25,8 +25,8 @@ Prove or disprove that, for every positive integer N, repeated application of N 
 
 ## Steps
 
-- [[programs/collatz-conjecture/pm-170-formalize|Formalize Collatz conjecture in Lean 4]] `open` · w20
-- [[programs/collatz-conjecture/pm-170-frontier|Map barriers, subcases & attack frontier for Collatz conjecture]] `open` · w30
+- [[programs/collatz-conjecture/pm-170-formalize|Formalize Collatz conjecture in Lean 4]] `verified` · w20
+- [[programs/collatz-conjecture/pm-170-frontier|Map barriers, subcases & attack frontier for Collatz conjecture]] `verified` · w30
 
 <!-- agihome:end -->
 

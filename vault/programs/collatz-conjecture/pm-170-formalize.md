@@ -4,7 +4,7 @@ type: step
 program: "collatz-conjecture"
 title: "Formalize Collatz conjecture in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/collatz-conjecture/#step-pm-170-formalize"
 tags:
   - agihome/step
   - agihome/program/collatz-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Collatz conjecture in Lean 4
 
-Program: [[programs/collatz-conjecture/index|Collatz conjecture]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/collatz-conjecture/index|Collatz conjecture]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

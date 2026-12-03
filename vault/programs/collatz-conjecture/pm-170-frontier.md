@@ -4,7 +4,7 @@ type: step
 program: "collatz-conjecture"
 title: "Map barriers, subcases & attack frontier for Collatz conjecture"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/collatz-conjecture/#step-pm-170-frontier"
 tags:
   - agihome/step
   - agihome/program/collatz-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Collatz conjecture
 
-Program: [[programs/collatz-conjecture/index|Collatz conjecture]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/collatz-conjecture/index|Collatz conjecture]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
