@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/collatz-conjecture/pm-170-formalize|Formalize Collatz conjecture in Lean 4]]
 
+### Unlocks
+
+- [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]]
+
 <!-- agihome:end -->
 
 ## Notes
