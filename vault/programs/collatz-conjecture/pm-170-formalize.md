@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Collatz
 
 - [[programs/collatz-conjecture/pm-170-frontier|Map barriers, subcases & attack frontier for Collatz conjecture]]
 - [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]]
+- [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]]
 
 <!-- agihome:end -->
 

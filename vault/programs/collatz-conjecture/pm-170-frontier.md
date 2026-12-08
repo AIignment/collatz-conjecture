@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]]
+- [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]]
 
 <!-- agihome:end -->
 
