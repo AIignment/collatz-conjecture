@@ -6,7 +6,7 @@ title: "Push the frontier: Collatz conjecture"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/collatz-conjecture/#step-frt_4e361a9ab3d2"
@@ -34,6 +34,7 @@ Prove or disprove that, for every positive integer N, repeated application of N 
 ### Unlocks
 
 - [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]]
+- [[programs/collatz-conjecture/frt_f718030173a7|Push the frontier: Collatz conjecture]]
 
 <!-- agihome:end -->
 

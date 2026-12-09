@@ -29,6 +29,8 @@ Prove or disprove that, for every positive integer N, repeated application of N 
 - [[programs/collatz-conjecture/pm-170-frontier|Map barriers, subcases & attack frontier for Collatz conjecture]] `verified` · w30
 - [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]] `verified` · w60
 - [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]] `verified` · w60
+- [[programs/collatz-conjecture/frt_f718030173a7|Push the frontier: Collatz conjecture]] `verified` · w60
+- [[programs/collatz-conjecture/task_5fc516014a8f26b0|Derive the modular inverse-tree rule for the odd Collatz map]] `verified` · w10
 
 <!-- agihome:end -->
 
