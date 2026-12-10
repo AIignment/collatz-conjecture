@@ -31,6 +31,9 @@ Prove or disprove that, for every positive integer N, repeated application of N 
 - [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]] `verified` · w60
 - [[programs/collatz-conjecture/frt_f718030173a7|Push the frontier: Collatz conjecture]] `verified` · w60
 - [[programs/collatz-conjecture/task_5fc516014a8f26b0|Derive the modular inverse-tree rule for the odd Collatz map]] `verified` · w10
+- [[programs/collatz-conjecture/frt_448fa4cbf406|Push the frontier: Collatz conjecture]] `verified` · w60
+- [[programs/collatz-conjecture/task_6c835c2f3574a322|Derive an explicit exponential finite-stopping density estimate]] `verified` · w10
+- [[programs/collatz-conjecture/task_e2cad68127022a7f|Find the exact exponential rate of the finite-descent density]] `verified` · w10
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Formalize Collatz conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 5
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/collatz-conjecture/#step-pm-170-formalize"
@@ -32,6 +32,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Collatz
 - [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]]
 - [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]]
 - [[programs/collatz-conjecture/frt_f718030173a7|Push the frontier: Collatz conjecture]]
+- [[programs/collatz-conjecture/frt_448fa4cbf406|Push the frontier: Collatz conjecture]]
 
 <!-- agihome:end -->
 

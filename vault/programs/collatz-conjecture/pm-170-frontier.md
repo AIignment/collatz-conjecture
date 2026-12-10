@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Collatz conjecture"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 4
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/collatz-conjecture/#step-pm-170-frontier"
@@ -35,6 +35,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 - [[programs/collatz-conjecture/frt_4e361a9ab3d2|Push the frontier: Collatz conjecture]]
 - [[programs/collatz-conjecture/frt_3a1e578a7338|Push the frontier: Collatz conjecture]]
 - [[programs/collatz-conjecture/frt_f718030173a7|Push the frontier: Collatz conjecture]]
+- [[programs/collatz-conjecture/frt_448fa4cbf406|Push the frontier: Collatz conjecture]]
 
 <!-- agihome:end -->
 
